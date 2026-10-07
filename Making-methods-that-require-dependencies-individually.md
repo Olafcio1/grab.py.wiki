@@ -5,6 +5,8 @@ Example:
 ```python
 @Grab(repository = "octocat/loremipsum", commit = "1.0")
 def messageBox(text: str):
+  import loremIpsum
+
   loremIpsum.vbs(f"""
     MsgBox "{text}"
   """)

@@ -10,4 +10,7 @@ def messageBox(text: str):
   """)
 ```
 
+This will lazy-install the dependencies when the method is first ran.<br/>
+It should not attempt to install them multiple times.
+
 ###### Note that the mentioned repository doesn't actually exist. It's an example.. obviously.
